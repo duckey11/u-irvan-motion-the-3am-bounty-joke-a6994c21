@@ -9,7 +9,7 @@ import sys
 
 JOKE = (
     "At 3AM my bounty agent beat 400 humans to the prize, "
-    "then paid the entry fee to race itself and lost.\n"
+    "then paid the entry fee to race itself and lost to itself.\n"
 )
 
 
